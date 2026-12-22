@@ -622,6 +622,143 @@
                 padding: 20px;
             }
         }
+
+    /* Beko customer reviews — responsive review cards */
+    .bk-customer-reviews {
+      padding: 3.5rem 1rem;
+      background: #f1f5f9;
+      border-top: 1px solid #e2e8f0;
+      scroll-margin-top: 100px;
+    }
+    .bk-customer-reviews .bk-review-inner {
+      max-width: 1180px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .bk-customer-reviews .bk-review-header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+    .bk-customer-reviews .bk-review-header h2 {
+      color: #0f172a;
+      font-size: clamp(1.35rem, 3vw, 2.25rem);
+      font-weight: 800;
+      line-height: 1.4;
+    }
+    .bk-customer-reviews .bk-review-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 1rem 1.25rem;
+      border-radius: 16px;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      margin-bottom: 1.25rem;
+    }
+    .bk-customer-reviews .bk-review-score {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: .65rem;
+    }
+    .bk-customer-reviews .bk-review-score strong {
+      font-size: 1.75rem;
+      font-weight: 900;
+      line-height: 1;
+      color: #0f172a;
+    }
+    .bk-customer-reviews .bk-review-stars {
+      color: #a15c00;
+      font-size: 1.15rem;
+      line-height: 1.4;
+      letter-spacing: 1px;
+      white-space: nowrap;
+    }
+    .bk-customer-reviews .bk-review-caption {
+      color: #64748b;
+      font-size: .82rem;
+      font-weight: 600;
+    }
+    .bk-customer-reviews .bk-review-map-link {
+      color: #007da8;
+      font-size: .9rem;
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+    .bk-customer-reviews .bk-review-map-link:focus-visible {
+      outline: 3px solid #006082;
+      outline-offset: 4px;
+    }
+    .bk-customer-reviews .bk-review-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: stretch;
+      gap: 1rem;
+    }
+    .bk-customer-reviews .bk-review-card {
+      box-sizing: border-box;
+      flex: 0 0 calc((100% - 2rem) / 3);
+      min-width: 0;
+      min-height: 180px;
+      padding: 1.25rem;
+      background: #fff;
+      border: 1px solid #e2e8f0;
+      border-radius: 16px;
+      box-shadow: 0 4px 12px rgba(15,23,42,.05);
+      display: flex;
+      flex-direction: column;
+      gap: .65rem;
+    }
+    .bk-customer-reviews .bk-review-person {
+      display: flex;
+      align-items: center;
+      gap: .7rem;
+      min-width: 0;
+    }
+    .bk-customer-reviews .bk-review-avatar {
+      display: grid;
+      place-items: center;
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      color: #007da8;
+      font-size: .85rem;
+      font-weight: 800;
+    }
+    .bk-customer-reviews .bk-review-person strong {
+      color: #0f172a;
+      font-size: 1rem;
+      font-weight: 800;
+      overflow-wrap: anywhere;
+    }
+    .bk-customer-reviews .bk-review-text {
+      margin: 0;
+      color: #334155;
+      font-size: .95rem;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+    }
+    .bk-customer-reviews .bk-review-footer {
+      text-align: center;
+      margin-top: 1.25rem;
+    }
+    @media (max-width: 900px) {
+      .bk-customer-reviews .bk-review-card {
+        flex-basis: calc((100% - 1rem) / 2);
+      }
+    }
+    @media (max-width: 600px) {
+      .bk-customer-reviews { padding: 2rem 1rem; }
+      .bk-customer-reviews .bk-review-card { flex-basis: 100%; }
+      .bk-customer-reviews .bk-review-summary { padding: .9rem; }
+    }
+
     </style>
 </head>
 <body>
@@ -757,6 +894,60 @@
         </div>
     </div>
 </section>
+
+
+  <!-- Customer Reviews — public Google Maps review excerpts -->
+  <section id="customer-reviews-section" class="bk-customer-reviews" aria-labelledby="bk-review-title">
+    <div class="bk-review-inner">
+      <div class="bk-review-header">
+        <h2 id="bk-review-title">تقييمات وآراء عملاء مركز صيانة بيكو</h2>
+      </div>
+      <div class="bk-review-summary">
+        <div class="bk-review-score">
+          <strong dir="ltr">5.0</strong>
+          <span class="bk-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</span>
+          <span class="bk-review-caption">من 3 مراجعات على خرائط Google</span>
+        </div>
+        <a class="bk-review-map-link" href="https://maps.app.goo.gl/k7quUzujpQqkteaCA" target="_blank" rel="noopener noreferrer">عرض جميع المراجعات على Google ←</a>
+      </div>
+      <div class="bk-review-grid" aria-label="مراجعات عملاء مركز صيانة بيكو">
+        <article class="bk-review-card">
+          <div class="bk-review-person">
+            <span class="bk-review-avatar" aria-hidden="true" dir="ltr">MF</span>
+            <div>
+              <strong dir="auto">Mohamed Fouad</strong>
+              <p class="bk-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="bk-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="bk-review-text">… كلمتهم في خلال ساعتين حلو المشكله شكرا جدا جدا</p>
+        </article>
+        <article class="bk-review-card">
+          <div class="bk-review-person">
+            <span class="bk-review-avatar" aria-hidden="true" dir="ltr">FI</span>
+            <div>
+              <strong dir="auto">Fouad Ibrahem</strong>
+              <p class="bk-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="bk-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="bk-review-text">جيد</p>
+        </article>
+        <article class="bk-review-card">
+          <div class="bk-review-person">
+            <span class="bk-review-avatar" aria-hidden="true" dir="ltr">HO</span>
+            <div>
+              <strong dir="auto">Hoda Omar</strong>
+              <p class="bk-review-caption">مراجعة على Google Maps</p>
+            </div>
+          </div>
+          <div class="bk-review-stars" role="img" aria-label="5 من 5 نجوم" dir="ltr">★★★★★</div>
+          <p class="bk-review-text">تقييم السعر: سعر رائع | الخدمات: صيانة أنظمة تكييف الهواء | مدة الانتظار: من 0 إلى 1 س</p>
+        </article>
+      </div>
+      <p class="bk-review-footer bk-review-caption">3 مراجعات متاحة • تم الاطلاع في 23 ديسمبر 2026</p>
+    </div>
+  </section>
 
 <section id="services">
     <div class="container">
@@ -948,3 +1139,6 @@
 
 </body>
 </html>
+
+
+
